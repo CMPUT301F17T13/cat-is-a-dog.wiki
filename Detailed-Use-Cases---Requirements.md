@@ -16,3 +16,13 @@ Use Case # | User Story Ref | Name | Goal | Trigger | Precondition | Postconditi
         4. App prompts the user to enter which days of the week the habit should occur on (MTWTFSS buttons). User selects at least one day of the week.
         5. User enters a start date for the habit, which is defaults to "now". User either changes the start date using a calendar picker or clicks "Ready to Start!"
         6. A new habit is assigned to the user and they are brought back to their habit summary page
+    - **Exceptions**
+        1. If either the title or habit schedule is empty and the user presses Ready to Go, no action occurs.
+        2. If the user exits the Add Habit interface without saving, no habit is created
+    - **Long Term** 
+        1. Add Habit interface opens on app
+        2. User enters a title for the habit, no more than 20 characters and presses "Next"
+        3. App switches screens and prompts user to enter a reason, no more than 30 characters long. User enters reason and presses "Next"
+        4. App switches screens and prompts the user to enter which days of the week the habit should occur on. User selects at least one day of the week and presses "Next"
+        5. App switches screens and prompts the user for a start date, which is defaults to "now". User either changes the start date using a calendar picker or clicks "Ready to Start!"
+        6. A new habit is assigned to the user and they are brought back to their TODO summary page
