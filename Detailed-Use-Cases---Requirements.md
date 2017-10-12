@@ -1,4 +1,4 @@
-0.
+1.
     - **Use Case #** UC 01.01
     - **User Story Ref** US 01.01.
         01 US 01.06.01
@@ -20,7 +20,7 @@
         4. App prompts the user to enter which days of the week the habit should occur on (MTWTFSS buttons). User selects at least one day of the week. 
         5. User enters a start date for the habit, which is defaults to "now". User either changes the start date using a calendar picker or clicks "Ready to Start!" 
         6. A new habit is assigned to the user and they are brought back to their habit summary page
-1.
+2.
     - **Use Case #** UC 01.02
     - **User Story Ref** US 01.03.
         01 US 01.08.01
@@ -36,7 +36,7 @@
         2. Pressing the "Edit" button brings the user to the "Edit Habit" interface 
         3. Pressing the "Delete" button deletes the user interface 
         2. User uses the return button to go back to the "Habit Summary" interface
-2.
+3.
     - **Use Case #** UC 01.03
     - **User Story Ref** US 01.04.
         01 US 01.06.01
@@ -51,7 +51,7 @@
     - **Basic Flow** 
         1. User enters "Edit Habit" interface. The title, reason, start date and schedule are editable to the user 
         2. User presses the "Save Changes" button and is returned to the "Habit Details" interface for that habit
-3.
+4.
     - **Use Case #** UC 01.04
     - **User Story Ref** US 01.05.01
     - **User Interface** Habit Details Interface
@@ -63,7 +63,7 @@
     - **Exceptions** 
     - **Basic Flow** 
         1. Upon deletion, user is brought back to the "Habit Summary" interface
-4.
+5.
     - **Use Case #** UC 01.05
     - **User Story Ref** US 01.03.
         01 US 01.04.
@@ -81,7 +81,7 @@
         1. User enters "Habit Summary" interface, which has a default tab of "My Habits" 
         2. User can browse through all their habits, with the title, schedule and visual status displayed 
         3. Long pressing on a habit navigates to the "View Habit" interface
-5.
+6.
     - **Use Case #** UC 01.06
     - **User Story Ref** US 01.07.01
     - **User Interface** Habit Summary Interface
@@ -95,7 +95,7 @@
         1. User enters "Habit Summary" interface, "Todo" tab 
         2. User can add an event for a habit due today by pressing the "Add Habit Event" 
         3. User can navigate away from the interface using the navigation bar or the habit summary tabs provided
-6.
+7.
     - **Use Case #** UC 01.07
     - **User Story Ref** US 05.03.01
     - **User Interface** Habit Summary Interface
@@ -109,7 +109,7 @@
         1. User enters "Habit Summary" interface, "Following" tab 
         2. User can view their friend's habits and their respective statuses 
         2. User can navigate away from the interface using the navigation bar or the habit summary tabs provided
-7.
+8.
     - **Use Case #** UC 02.01
     - **User Story Ref** US 02.01.
         01 US 02.02.
@@ -138,7 +138,7 @@
         4. User optionally attaches their current location to the event 
         4. User presses the "Save" button. 
         5. App shows the newly created habit event.
-8.
+9.
     - **Use Case #** UC 02.02
     - **User Story Ref** US 02.04.01
     - **User Interface** Habit Event Details Interface
@@ -152,7 +152,7 @@
         1. View Habit Event interface is shown to the user. 
         2. User closes the habit event details page. 
         3. App returns to the previous page.
-9.
+10.
     - **Use Case #** UC 02.03
     - **User Story Ref** US 02.05.01
     - **User Interface** Edit Habit Event Interface
@@ -168,7 +168,7 @@
         2. User makes edits to the fields. 
         3. User presses the "Save" button. 
         4. App shows the edited habit event.
-10.
+11.
     - **Use Case #** UC 02.04
     - **User Story Ref** US 02.06.01
     - **User Interface** Habit Event Details Interface
@@ -182,7 +182,7 @@
         1. A "Do you wish to delete the habit event?" message is presented to the user. 
         2. User confirms. 
         3. App returns to the previous page.
-11.
+12.
     - **Use Case #** UC 03.01
     - **User Story Ref** US 04.01.
         01 US 06.02.01
@@ -196,7 +196,7 @@
     - **Basic Flow** 
         1. User views the habit event map, where geomarkers indicate the locations of your habit events 
         2. User views his/her history list, sorted in reverse chronological order.
-12.
+13.
     - **Use Case #** UC 03.02
     - **User Story Ref** US 04.01.
         01 US 06.03.
@@ -212,7 +212,7 @@
         1. The User enters the "Habit History" interface, which has a default navigation tab of "My History". This shows all the habit events for that user 
         2. If the user selects the "Friends" tab, the history will only contain the most recent event for each habit belonging to participants the user is following 
         3. If the user selects the "All" tab, all the habit events for the user as well as belonging to his/her friends are displayed.
-13.
+14.
     - **Use Case #** UC 03.03
     - **User Story Ref** US 04.02.01
     - **User Interface** Habit History Search Interface
@@ -226,7 +226,7 @@
         1. User unchecks or checks off Habits in the "Filter by Habit" page. 
         2. User presses "Search" 
         3. App returns to the habit history.
-14.
+15.
     - **Use Case #** UC 03.04
     - **User Story Ref** US 04.03.01
     - **User Interface** Habit History Search Interface
@@ -241,7 +241,7 @@
         1. User types into the search bar. 
         2. User presses Search. 
         3. App return to the habit history.
-15.
+16.
     - **Use Case #** UC 03.05
     - **User Story Ref** US 06.04.01
     - **User Interface** Habit History Search Interface
@@ -253,7 +253,7 @@
     - **Exceptions** 
         4. If the user has not granted GPS permissions to the app, the app will prompt the user to grant the app permission
     - **Basic Flow** 
-16.
+17.
     - **Use Case #**  
         5. If the user's GPS is disabled or not functional, present an error message to the user and return to habit history view
     - **User Story Ref** 
@@ -267,7 +267,7 @@
     - **Postcondition** 
     - **Exceptions** 
     - **Basic Flow** 
-17.
+18.
     - **Use Case #** UC 04.01
     - **User Story Ref** US 05.01.01
     - **User Interface** User Friends Interface
@@ -279,7 +279,7 @@
     - **Exceptions** 
     - **Basic Flow** 
         1. User views the other users.
-18.
+19.
     - **Use Case #** UC 04.02
     - **User Story Ref** US 05.01.01
     - **User Interface** User Search Interface
@@ -292,7 +292,7 @@
         1. If the user is already following that other user, the app tells the user that they are already following this person, and does not continue.
     - **Basic Flow** 
         1. User creates the request to follow.
-19.
+20.
     - **Use Case #** UC 04.04
     - **User Story Ref** US 05.02.01
     - **User Interface** User Follow Request Interface
