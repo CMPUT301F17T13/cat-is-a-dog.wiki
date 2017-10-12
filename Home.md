@@ -1,5 +1,6 @@
 Welcome to the cat-is-a-dog wiki!
 
+# Table of Contents
 * [Requirements Specification](Detailed-Use-Cases---Requirements): describes, using detailed textual use cases, the tasks for using the application.
 * [User Interface Mockup and Storyboard](User-Interface-Mockups-and-Storyboard): Diagram for the layout of the user interface
 * [Release Planning](Release-Planning): plan  for the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5
