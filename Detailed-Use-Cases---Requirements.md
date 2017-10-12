@@ -53,32 +53,42 @@ completion metrics over time for that habit
         1. Upon deletion, user is brought back to the "Habit Summary" interface
     - **Basic Flow** 
 5.
-    - **User Story Ref** 
-    - **Name** 
-    - **Goal** 
-    - **Trigger** 
+    - **User Story Ref** US 01.03.01, US 01.04.01, US 01.05.01, US 01.08.01
+    - **Name** GetMyHabits
+    - **Goal** User sees a summary of all their habits
+    - **Trigger** User selects "Habit Summary" from the navigation menu, then goes to the "My Habits" tab (default)
     - **Precondition** 
-    - **Postcondition** 
+    - **Postcondition** User sees a summary of all their habits, with Title, Weekly Schedule and Visual Status indicated
     - **Exceptions** 
+        1. If user has no habits to display, a friendly message is shown instead urging the user to add their first habit
     - **Basic Flow** 
+        1. User enters "Habit Summary" interface, which has a default tab of "My Habits"
+        2. User can browse through all their habits, with the title, schedule and visual status displayed
+        3. Long pressing on a habit navigates to the "View Habit" interface
 6.
-    - **User Story Ref** 
-    - **Name** 
-    - **Goal** 
-    - **Trigger** 
-    - **Precondition** 
-    - **Postcondition** 
+    - **User Story Ref** US 01.07.01
+    - **Name** GetTodoHabits
+    - **Goal** User sees the habits due today
+    - **Trigger** User selects "Habit Summary" from the navigation menu and then the "Todo" tab
+    - **Precondition** User has at least one habit
+    - **Postcondition** User sees a summary of all their habits due today, with Title, Visual Status and "Add Habit Event" button 
     - **Exceptions** 
     - **Basic Flow** 
+        1. User enters "Habit Summary" interface, "Todo" tab
+        2. User can add an event for a habit due today by pressing the "Add Habit Event"
+        3. User can navigate away from the interface using the navigation bar or the habit summary tabs provided
 7.
-    - **User Story Ref** 
-    - **Name** 
-    - **Goal** 
-    - **Trigger** 
-    - **Precondition** 
-    - **Postcondition** 
+    - **User Story Ref** US 05.03.01
+    - **Name** GetFollowingHabits
+    - **Goal** User sees a list of habits for participants they are granted to follow
+    - **Trigger** User selects "Habit Summary" from the navigation menu and then the "Following" tab
+    - **Precondition** User has at least one friend
+    - **Postcondition** User sees a summary of all their friend's habits, with the title and visual status of each displayed
     - **Exceptions** 
     - **Basic Flow** 
+        1. User enters "Habit Summary" interface, "Following" tab
+        2. User can view their friend's habits and their respective statuses
+        3. User can navigate away from the interface using the navigation bar or the habit summary tabs provided
 8.
     - **User Story Ref** 
     - **Name** 
@@ -115,3 +125,84 @@ completion metrics over time for that habit
     - **Postcondition** 
     - **Exceptions** 
     - **Basic Flow** 
+12.
+    - **User Story Ref** 
+    - **Name** 
+    - **Goal** 
+    - **Trigger** 
+    - **Precondition** 
+    - **Postcondition** 
+    - **Exceptions** 
+    - **Basic Flow** 
+13.
+    - **User Story Ref** 
+    - **Name** 
+    - **Goal** 
+    - **Trigger** 
+    - **Precondition** 
+    - **Postcondition** 
+    - **Exceptions** 
+    - **Basic Flow** 
+14.
+    - **User Story Ref** 
+    - **Name** 
+    - **Goal** 
+    - **Trigger** 
+    - **Precondition** 
+    - **Postcondition** 
+    - **Exceptions** 
+    - **Basic Flow** 
+15.
+    - **User Story Ref** 
+    - **Name** 
+    - **Goal** 
+    - **Trigger** 
+    - **Precondition** 
+    - **Postcondition** 
+    - **Exceptions** 
+    - **Basic Flow** 
+16.
+    - **User Story Ref** 
+    - **Name** 
+    - **Goal** 
+    - **Trigger** 
+    - **Precondition** 
+    - **Postcondition** 
+    - **Exceptions** 
+    - **Basic Flow** 
+17.
+    - **User Story Ref** 
+    - **Name** 
+    - **Goal** 
+    - **Trigger** 
+    - **Precondition** 
+    - **Postcondition** 
+    - **Exceptions** 
+    - **Basic Flow** 
+18.
+    - **User Story Ref** 
+    - **Name** 
+    - **Goal** 
+    - **Trigger** 
+    - **Precondition** 
+    - **Postcondition** 
+    - **Exceptions** 
+    - **Basic Flow** 
+19.
+    - **User Story Ref** 
+    - **Name** 
+    - **Goal** 
+    - **Trigger** 
+    - **Precondition** 
+    - **Postcondition** 
+    - **Exceptions** 
+    - **Basic Flow** 
+20.
+    - **User Story Ref** 
+    - **Name** 
+    - **Goal** 
+    - **Trigger** 
+    - **Precondition** 
+    - **Postcondition** 
+    - **Exceptions** 
+    - **Basic Flow**  
