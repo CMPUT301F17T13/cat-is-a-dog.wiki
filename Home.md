@@ -3,7 +3,7 @@ Welcome to the cat-is-a-dog wiki!
 * [Requirements Specification](Detailed-Use-Cases---Requirements): describes, using detailed textual use cases, the tasks for using the application.
 * [User Interface Mockup and Storyboard](User-Interface-Mockups-and-Storyboard): Diagram for the layout of the user interface
 * [Release Planning](Release-Planning): plan  for the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5
-* [Glossary and Information Sources](google.com): special terminology in the application domain (a list of useful informational references or links to related or competitive products) 
+* [Glossary and Information Sources](Glossary-and-Information-Sources): special terminology in the application domain (a list of useful informational references or links to related or competitive products) 
 
 ## License
 Copyright (c) 2017 Nathan Liebrecht, James Hryniw, Leland Jansen, Abid Rahman, Kevin Wang
