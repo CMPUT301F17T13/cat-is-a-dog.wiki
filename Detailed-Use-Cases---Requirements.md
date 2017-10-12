@@ -251,22 +251,11 @@
     - **Precondition** Have GPS enabled on the phone, with proper permissions granted to the app
     - **Postcondition** The habit history events are filtetered such that they have a location attached that is within 5km of the user's current location
     - **Exceptions** 
-        4. If the user has not granted GPS permissions to the app, the app will prompt the user to grant the app permission
+        1. If the user has not granted GPS permissions to the app, the app will prompt the user to grant the app permission 
+        2. If the user's GPS is disabled or not functional, present an error message to the user and return to habit history view
     - **Basic Flow** 
-*
-    - **Use Case #**  
-        5. If the user's GPS is disabled or not functional, present an error message to the user and return to habit history view
-    - **User Story Ref** 
         1. User toggles "Events Near Me" button on map 
         2. Map and history list update to show only habit events that occured within 5km of the user's current location
-    - **User Interface** 
-    - **Name** 
-    - **Goal** 
-    - **Trigger** 
-    - **Precondition** 
-    - **Postcondition** 
-    - **Exceptions** 
-    - **Basic Flow** 
 *
     - **Use Case #** UC 04.01
     - **User Story Ref** US 05.01.01
