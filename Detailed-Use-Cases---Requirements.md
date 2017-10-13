@@ -1,3 +1,24 @@
+- [UC 01.01 (CreateHabit)](#UC-0101-CreateHabit)
+- [UC 01.02 (ViewHabit)](#UC-0102-ViewHabit)
+- [UC 01.03 (EditHabit)](#UC-0103-EditHabit)
+- [UC 01.04 (DeleteHabit)](#UC-0104-DeleteHabit)
+- [UC 01.05 (GetMyHabits)](#UC-0105-GetMyHabits)
+- [UC 01.06 (GetTodoHabits)](#UC-0106-GetTodoHabits)
+- [UC 01.07 (GetFollowingHabits)](#UC-0107-GetFollowingHabits)
+- [UC 02.01 (AddHabitEvent)](#UC-0201-AddHabitEvent)
+- [UC 02.02 (ViewHabitEvent)](#UC-0202-ViewHabitEvent)
+- [UC 02.03 (EditHabitEvent)](#UC-0203-EditHabitEvent)
+- [UC 02.04 (DeleteHabitEvent)](#UC-0204-DeleteHabitEvent)
+- [UC 03.01 (ViewHabitHistory)](#UC-0301-ViewHabitHistory)
+- [UC 03.02 (FilterHabitHistoryByUserType)](#UC-0302-FilterHabitHistoryByUserType)
+- [UC 03.03 (FilterHabitHistoryByHabit)](#UC-0303-FilterHabitHistoryByHabit)
+- [UC 03.04 (FilterHabitHistoryByComment)](#UC-0304-FilterHabitHistoryByComment)
+- [UC 03.05 (FilterHabitHistoryByLocation)](#UC-0305-FilterHabitHistoryByLocation)
+- [UC 04.01 (ViewUsersList)](#UC-0401-ViewUsersList)
+- [UC 04.02 (RequestFollow)](#UC-0402-RequestFollow)
+- [UC 04.04 (AcceptFollow)](#UC-0404-AcceptFollow)
+
+
 ### UC 01.01 (CreateHabit)
 - **User Story Ref** US 01.01.
     01 US 01.06.01
