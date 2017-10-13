@@ -102,9 +102,9 @@ Presents the user's followers and the list of users that are followed. Clicking 
   
 Use Case # UC 04.04 -- AcceptFollow
 
-<img src="https://i.imgur.com/lUO3c5F.png" data-canonical-src="https://i.imgur.com/lUO3c5F.png" width="300"> 
+<img src="https://i.imgur.com/jF9aByT.png" data-canonical-src="https://i.imgur.com/jF9aByT.png" width="300"> 
   
-Presents the user with a list of follow requests. Clicking on a request will prompt the user to Accept or Reject. 
+Presents the user with a list of follow requests. Clicking on the checkmark will accept the follow request and the cross will reject the follow request.
 
 ## User Search Interface  
   
