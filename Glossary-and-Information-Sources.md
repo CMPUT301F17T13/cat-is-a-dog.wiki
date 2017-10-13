@@ -1,5 +1,10 @@
 # Glossary and Information Sources
 
+## Terminology
+* User: a person using the application.
+* Habit: a repeated action that the user would like to reinforce.
+* Habit event: an instance of completing a habit -- includes information associated to that event.
+* Storage: the internal local disk storage of the device running the app.
 
 ## License
 Copyright (c) 2017 Nathan Liebrecht, James Hryniw, Leland Jansen, Abid Rahman, Kevin Wang
