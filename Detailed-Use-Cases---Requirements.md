@@ -19,7 +19,7 @@
 - [UC 04.04 (AcceptFollow)](#uc-0404-acceptfollow)
 
 
-### UC 01.01 (CreateHabit)
+## UC 01.01 (CreateHabit)
 - **User Story Ref** US 01.01.
     01 US 01.06.01
 - **User Interface** Habit Summary Interface
@@ -39,7 +39,7 @@
 - **Exceptions** 
     1. If either the title or habit schedule is empty and the user presses Ready to Go, no action occurs. 
     2. If the user exits the Add Habit interface without saving, no habit is created
-### UC 01.02 (ViewHabit)
+## UC 01.02 (ViewHabit)
 - **User Story Ref** US 01.03.
     01 US 01.08.01
 - **User Interface** Habit Details Interface
@@ -53,7 +53,7 @@
     3. Pressing the "Delete" button deletes the user interface 
     2. User uses the return button to go back to the "Habit Summary" interface
 - **Exceptions** 
-### UC 01.03 (EditHabit)
+## UC 01.03 (EditHabit)
 - **User Story Ref** US 01.04.
     01 US 01.06.01
 - **User Interface** Edit Habit Interface
@@ -66,7 +66,7 @@
     2. User presses the "Save Changes" button and is returned to the "Habit Details" interface for that habit
 - **Exceptions** 
     1. If user closes the app or exits without saving, they will be brought back to the "Habit Details" interface with the habit unchanged
-### UC 01.04 (DeleteHabit)
+## UC 01.04 (DeleteHabit)
 - **User Story Ref** US 01.05.01
 - **User Interface** Habit Details Interface
 - **Goal** User deletes the habit from his list
@@ -76,7 +76,7 @@
 - **Basic Flow** 
     1. Upon deletion, user is brought back to the "Habit Summary" interface
 - **Exceptions** 
-### UC 01.05 (GetMyHabits)
+## UC 01.05 (GetMyHabits)
 - **User Story Ref** US 01.03.
     01 US 01.04.
     01 US 01.05.
@@ -92,7 +92,7 @@
     3. Long pressing on a habit navigates to the "View Habit" interface
 - **Exceptions** 
     1. If user has no habits to display, a friendly message is shown instead urging the user to add their first habit
-### UC 01.06 (GetTodoHabits)
+## UC 01.06 (GetTodoHabits)
 - **User Story Ref** US 01.07.01
 - **User Interface** Habit Summary Interface
 - **Goal** User sees the habits due today
@@ -104,7 +104,7 @@
     2. User can add an event for a habit due today by pressing the "Add Habit Event" 
     3. User can navigate away from the interface using the navigation bar or the habit summary tabs provided
 - **Exceptions** 
-### UC 01.07 (GetFollowingHabits)
+## UC 01.07 (GetFollowingHabits)
 - **User Story Ref** US 05.03.01
 - **User Interface** Habit Summary Interface
 - **Goal** User sees a list of habits for participants they are granted to follow
@@ -116,7 +116,7 @@
     2. User can view their friend's habits and their respective statuses 
     2. User can navigate away from the interface using the navigation bar or the habit summary tabs provided
 - **Exceptions** 
-### UC 02.01 (AddHabitEvent)
+## UC 02.01 (AddHabitEvent)
 - **User Story Ref** US 02.01.
     01 US 02.02.
     01 US 02.03.
@@ -143,7 +143,7 @@
     536 bytes, the app will cancel the save operation and present an error message to the user, returning to the creation form. 
     4. If the user has not granted GPS permissions to the app and they request to attach their location, the app will prompt the user to grant the app permission 
     5. If the user's GPS is disabled or not functional, present an error message to the user and return to the creation form
-### UC 02.02 (ViewHabitEvent)
+## UC 02.02 (ViewHabitEvent)
 - **User Story Ref** US 02.04.01
 - **User Interface** Habit Event Details Interface
 - **Goal** User views the details of a habit event
@@ -155,7 +155,7 @@
     2. User closes the habit event details page. 
     3. App returns to the previous page.
 - **Exceptions** 
-### UC 02.03 (EditHabitEvent)
+## UC 02.03 (EditHabitEvent)
 - **User Story Ref** US 02.05.01
 - **User Interface** Edit Habit Event Interface
 - **Goal** User edits the details of a habit event
@@ -169,7 +169,7 @@
     4. App shows the edited habit event.
 - **Exceptions** 
     1. If the user closes the edit form without saving, no changes are made to the original habit event.
-### UC 02.04 (DeleteHabitEvent)
+## UC 02.04 (DeleteHabitEvent)
 - **User Story Ref** US 02.06.01
 - **User Interface** Habit Event Details Interface
 - **Goal** User deletes a habit event
@@ -181,7 +181,7 @@
     2. User confirms. 
     3. App returns to the previous page.
 - **Exceptions** 
-### UC 03.01 (ViewHabitHistory)
+## UC 03.01 (ViewHabitHistory)
 - **User Story Ref** US 04.01.
     01 US 06.02.01
 - **User Interface** Habit History Interface
@@ -193,7 +193,7 @@
     1. User views the habit event map, where geomarkers indicate the locations of your habit events 
     2. User views his/her history list, sorted in reverse chronological order.
 - **Exceptions** 
-### UC 03.02 (FilterHabitHistoryByUserType)
+## UC 03.02 (FilterHabitHistoryByUserType)
 - **User Story Ref** US 04.01.
     01 US 06.03.
     01 US 06.04.01
@@ -207,7 +207,7 @@
     2. If the user selects the "Friends" tab, the history will only contain the most recent event for each habit belonging to participants the user is following 
     3. If the user selects the "All" tab, all the habit events for the user as well as belonging to his/her friends are displayed.
 - **Exceptions** 
-### UC 03.03 (FilterHabitHistoryByHabit)
+## UC 03.03 (FilterHabitHistoryByHabit)
 - **User Story Ref** US 04.02.01
 - **User Interface** Habit History Search Interface
 - **Goal** User filters the habit history by the habit.
@@ -219,7 +219,7 @@
     2. User presses "Search" 
     3. App returns to the habit history.
 - **Exceptions** 
-### UC 03.04 (FilterHabitHistoryByComment)
+## UC 03.04 (FilterHabitHistoryByComment)
 - **User Story Ref** US 04.03.01
 - **User Interface** Habit History Search Interface
 - **Goal** User filters the habit history by the text in the comment.
@@ -232,7 +232,7 @@
     3. App return to the habit history.
 - **Exceptions** 
     1. If "Search" is pressed and the search bar is empty, do not continue, and prompt user to enter text.
-### UC 03.05 (FilterHabitHistoryByLocation)
+## UC 03.05 (FilterHabitHistoryByLocation)
 - **User Story Ref** US 06.04.01
 - **User Interface** Habit History Search Interface
 - **Goal** User filters the habit history by the attached location of the event
@@ -245,7 +245,7 @@
 - **Exceptions** 
     1. If the user has not granted GPS permissions to the app, the app will prompt the user to grant the app permission 
     2. If the user's GPS is disabled or not functional, present an error message to the user and return to habit history view
-### UC 04.01 (ViewUsersList)
+## UC 04.01 (ViewUsersList)
 - **User Story Ref** US 05.01.01
 - **User Interface** User Friends Interface
 - **Goal** User sees the other users who are using the application.
@@ -255,7 +255,7 @@
 - **Basic Flow** 
     1. User views the other users.
 - **Exceptions** 
-### UC 04.02 (RequestFollow)
+## UC 04.02 (RequestFollow)
 - **User Story Ref** US 05.01.01
 - **User Interface** User Search Interface
 - **Goal** User requests permission from another user to follow that user.
@@ -266,7 +266,7 @@
     1. User creates the request to follow.
 - **Exceptions** 
     1. If the user is already following that other user, the app tells the user that they are already following this person, and does not continue.
-### UC 04.04 (AcceptFollow)
+## UC 04.04 (AcceptFollow)
 - **User Story Ref** US 05.02.01
 - **User Interface** User Follow Request Interface
 - **Goal** User accepts a request for permission to follow that user.
