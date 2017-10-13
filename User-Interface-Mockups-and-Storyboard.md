@@ -22,9 +22,9 @@ Following: Summary of each user's habits that the current user is following.
 ## Habit Details Interface  
 Use Case # UC 01.02 -- ViewHabit  
 
-<img src="https://i.imgur.com/XOECN1x.png" data-canonical-src="https://i.imgur.com/XOECN1x.png" width="300">  
+<img src="https://i.imgur.com/rDpKfxY.png" data-canonical-src="https://i.imgur.com/rDpKfxY.png" width="300">  
 
-Presents the habit details to the user. The graph at the bottom shows the accumulation of habit events over time for this particular habit.
+Presents the habit details to the user.
 
 ## Add Habit Interface  
 
