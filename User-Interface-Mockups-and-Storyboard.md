@@ -2,6 +2,14 @@
 
 ## Non-trivial Storyboard
 
+  
+## Login Interface  
+  
+<img src="https://i.imgur.com/jFgBJA8.png" data-canonical-src="https://i.imgur.com/jFgBJA8.png" width="300">  
+  
+Allows the user to login to the app. 
+The google button was taken from the following website:  
+http://yasirameen.com/2016/05/sign-in-with-google/  
 
 ## Habit Summary Interface (three screens: My Habits, Todo, Following)  
 Use Case # UC 01.01 - CreateHabit  
