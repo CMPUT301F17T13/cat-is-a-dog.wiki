@@ -1,7 +1,8 @@
 # User Interface Mockups and Storyboard
 
-## Non-trivial Storyboard
+## Non-trivial Storyboard - Adding a Habit Event  
 
+<img src="https://i.imgur.com/v2NDyVC.jpg" data-canonical-src="https://i.imgur.com/v2NDyVC.jpg" width="700">  
   
 ## Login Interface  
   
