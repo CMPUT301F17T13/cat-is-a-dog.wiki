@@ -2,6 +2,7 @@
 
 ### Non-trivial Storyboard
 ### Habit Summary Interface (three screens: My Habits, Todo, Following)
+![Habit Summary Following](https://i.imgur.com/AP2Ncbm.png) ![Habit Summary MyHabits] (https://i.imgur.com/vtSeMyG.png) ![Habit Summary Todo](https://i.imgur.com/C7KMqKs.png)
 ### Habit Details Interface
 ### Add Habit Interface
 ### Edit Habit Interface
