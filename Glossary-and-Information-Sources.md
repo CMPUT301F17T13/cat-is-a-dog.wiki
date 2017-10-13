@@ -6,6 +6,12 @@
 * Habit event: an instance of completing a habit -- includes optional information associated to that event.
 * Storage: the internal local disk storage of the device running the app.
 
+## Competing Products
+* [Loop Habit Tracker](https://play.google.com/store/apps/details?id=org.isoron.uhabits&hl=en)
+* [Habit Tracker](https://play.google.com/store/apps/details?id=com.oristats.habitbull&hl=en)
+* [HabitHub](https://play.google.com/store/apps/details?id=com.rstudioz.habits&hl=en)
+* [Goal Tracker & Habit List](https://play.google.com/store/apps/details?id=info.intrasoft.habitgoaltracker&hl=en)
+
 ## License
 Copyright (c) 2017 Nathan Liebrecht, James Hryniw, Leland Jansen, Abid Rahman, Kevin Wang
 
