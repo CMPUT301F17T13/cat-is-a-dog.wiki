@@ -218,7 +218,7 @@
     - **User Interface** Habit History Search Interface
     - **Name** FilterHabitHistoryByHabit
     - **Goal** User filters the habit history by the habit.
-    - **Trigger** User opens a "Filter by Habit" page.
+    - **Trigger** User presses the "Filter by Habit" button in the search interface.
     - **Precondition** The habits events in the list are associated to various habits.
     - **Postcondition** The habits history events are filtered so that only the habit events associated with a habit selected in the "Filter by Habit" page are shown
     - **Exceptions** 
@@ -232,7 +232,7 @@
     - **User Interface** Habit History Search Interface
     - **Name** FilterHabitHistoryByComment
     - **Goal** User filters the habit history by the text in the comment.
-    - **Trigger** User opens a "Filter by Comment" page.
+    - **Trigger** User presses the "Filter by Comment" button in the search interface.
     - **Precondition** The habits events in the list have various comments.
     - **Postcondition** The habit history events are filtered so that only the habit events with comments containg the text in the search bar are shown.
     - **Exceptions** 
