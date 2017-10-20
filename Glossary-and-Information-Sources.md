@@ -12,7 +12,7 @@
 * [HabitHub](https://play.google.com/store/apps/details?id=com.rstudioz.habits&hl=en)
 * [Goal Tracker & Habit List](https://play.google.com/store/apps/details?id=info.intrasoft.habitgoaltracker&hl=en)
 
-## License
+## MIT License
 Copyright (c) 2017 Nathan Liebrecht, James Hryniw, Leland Jansen, Abid Rahman, Kevin Wang
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
