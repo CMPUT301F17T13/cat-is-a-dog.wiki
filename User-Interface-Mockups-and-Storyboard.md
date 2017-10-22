@@ -122,4 +122,9 @@ Use Case # UC 04.02 -- RequestFollow
 <img src="https://i.imgur.com/Em0j62T.png" data-canonical-src="https://i.imgur.com/Em0j62T.png" width="300"> 
   
 Allows the user to search for verified users of the app. Clicking the follow button will send a follow request to that user.  
+
+
+## Notes and clarifications
+* Left hamburger menu is the same on every screen
+
   
