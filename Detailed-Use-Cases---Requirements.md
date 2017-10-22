@@ -17,11 +17,11 @@
 - [UC 04.01 (ViewUsersList)](#uc-0401-viewuserslist)
 - [UC 04.02 (RequestFollow)](#uc-0402-requestfollow)
 - [UC 04.04 (AcceptFollow)](#uc-0404-acceptfollow)
+- [UC 04.05 (CreateAccount)](#uc-0405-createaccount)
 
 
 ## UC 01.01 (CreateHabit)
-- **User Story Ref** US 01.01.
-    01 US 01.06.01
+- **User Story Ref** US 01.01.01 US 01.06.01
 - **User Interface** Habit Summary Interface
 - **Goal** User wants to begin tracking a habit
 - **Trigger** User is in the "My Habits" tab and presses the floating plus button
@@ -40,8 +40,7 @@
     1. If either the title or habit schedule is empty and the user presses Ready to Go, no action occurs. 
     2. If the user exits the Add Habit interface without saving, no habit is created
 ## UC 01.02 (ViewHabit)
-- **User Story Ref** US 01.03.
-    01 US 01.08.01
+- **User Story Ref** US 01.03.01 US 01.08.01
 - **User Interface** Habit Details Interface
 - **Goal** User sees a detailed view of all habit information
 - **Trigger** User is in the "My Habits" tab and long presses on a habit item
@@ -50,12 +49,11 @@
 - **Basic Flow** 
     1. User enters "Habit Details" interface, he/she can view the habit title, reason, start date and completion metrics over time for that habit 
     2. Pressing the "Edit" button brings the user to the "Edit Habit" interface 
-    3. Pressing the "Delete" button deletes the habit 
+    3. Pressing the "Delete" button deletes the habit item and returns to the "Habit Summary" interface 
     2. User uses the return button to go back to the "Habit Summary" interface
 - **Exceptions** 
 ## UC 01.03 (EditHabit)
-- **User Story Ref** US 01.04.
-    01 US 01.06.01
+- **User Story Ref** US 01.04.01 US 01.06.01
 - **User Interface** Edit Habit Interface
 - **Goal** User changes the habit details
 - **Trigger** User is in the "Habit Details" interface and presses an "Edit Details" button
@@ -77,10 +75,7 @@
     1. Upon deletion, user is brought back to the "Habit Summary" interface
 - **Exceptions** 
 ## UC 01.05 (GetMyHabits)
-- **User Story Ref** US 01.03.
-    01 US 01.04.
-    01 US 01.05.
-    01 US 01.08.01
+- **User Story Ref** US 01.02.01 US 01.03.01 US 01.04.01 US 01.05.01 US 01.08.01
 - **User Interface** Habit Summary Interface
 - **Goal** User sees a summary of all their habits
 - **Trigger** User selects "Habit Summary" from the navigation menu, then goes to the "My Habits" tab (default)
@@ -117,11 +112,7 @@
     2. User can navigate away from the interface using the navigation bar or the habit summary tabs provided
 - **Exceptions** 
 ## UC 02.01 (AddHabitEvent)
-- **User Story Ref** US 02.01.
-    01 US 02.02.
-    01 US 02.03.
-    01 US 02.07.
-    01 US 06.01.01
+- **User Story Ref** US 02.01.01 US 02.02.01 US 02.03.01 US 02.07.01 US 06.01.01
 - **User Interface** Add Habit Event Interface
 - **Goal** User records outcome of a habit planned for this day
 - **Trigger** For a Habit shown to be planned for today, a user selects the "Add Habit Event" button for that Habit item
@@ -140,7 +131,7 @@
     1. If the habit event has already been created for that habit that day, the app does not let the user access the Add Habit event interface. 
     2. If the user closes the Add Habit event interface without saving, no new habit is added. 
     3. If the photograph is larger than 65
-    536 bytes, the app will cancel the save operation and present an error message to the user, returning to the creation form. 
+    536 bytes, the app will cancel the save operation and present an error message to the user, returning to the creation form. Possible extension: Alternatively, we can compress the image to an appropriate size instead of presenting the user with an error. 
     4. If the user has not granted GPS permissions to the app and they request to attach their location, the app will prompt the user to grant the app permission 
     5. If the user's GPS is disabled or not functional, present an error message to the user and return to the creation form
 ## UC 02.02 (ViewHabitEvent)
@@ -182,8 +173,7 @@
     3. App returns to the previous page.
 - **Exceptions** 
 ## UC 03.01 (ViewHabitHistory)
-- **User Story Ref** US 04.01.
-    01 US 06.02.01
+- **User Story Ref** US 04.01.01 US 06.02.01
 - **User Interface** Habit History Interface
 - **Goal** User sees the habit events on a map and in list format.
 - **Trigger** User clicks on "View Habit History" button.
@@ -194,9 +184,7 @@
     2. User views his/her history list, sorted in reverse chronological order.
 - **Exceptions** 
 ## UC 03.02 (FilterHabitHistoryByUserType)
-- **User Story Ref** US 04.01.
-    01 US 06.03.
-    01 US 06.04.01
+- **User Story Ref** US 04.01.01 US 06.03.01 US 06.04.01
 - **User Interface** Habit History Search Interface
 - **Goal** User can see either only his/her own habit events, his/her friends' habit events, or both
 - **Trigger** User selects the "My History", "Friends", or "All" tab on the "Habit History" interface
@@ -276,3 +264,14 @@
 - **Basic Flow** 
     1. User accepts the request to follow.
 - **Exceptions** 
+## UC 04.05 (CreateAccount)
+- **User Story Ref** US 03.01.01
+- **User Interface** User Create Account
+- **Goal** User creates an account or signs in (authenticates with Google) so they can use the app
+- **Trigger** User launches app and is not already signed in
+- **Precondition** The user is not signed in
+- **Postcondition** The user is signed in
+- **Basic Flow** 
+    1. User chooses "Sign in with Google"  
+    2. Enters their credentials
+- **Exceptions** If the users credentials are incorrect, they will not be allowed to sign in and asked to retry following Google's standard authentication process.
