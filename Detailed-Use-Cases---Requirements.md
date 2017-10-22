@@ -50,7 +50,7 @@
 - **Basic Flow** 
     1. User enters "Habit Details" interface, he/she can view the habit title, reason, start date and completion metrics over time for that habit 
     2. Pressing the "Edit" button brings the user to the "Edit Habit" interface 
-    3. Pressing the "Delete" button deletes the user interface 
+    3. Pressing the "Delete" button deletes the habit 
     2. User uses the return button to go back to the "Habit Summary" interface
 - **Exceptions** 
 ## UC 01.03 (EditHabit)
