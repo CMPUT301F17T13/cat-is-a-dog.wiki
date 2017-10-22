@@ -17,6 +17,7 @@ Attending: Ian, James, Nathan, Leland
   * Top left hamburger menu is currently intended to be the same on every page
   * Would rather see delays with a weekly schedule then no delays with a longer timeline for each goal
   * Which license? Specify that we're using MIT.
+    * Post-meeting: Changing to Apache 2.0
 * Part 3:
   * James and Kevin are doing preliminary UML diagrams
   * Question: How detailed does the UML diagram need to be?
