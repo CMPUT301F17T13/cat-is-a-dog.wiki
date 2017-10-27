@@ -1,3 +1,26 @@
+## 2017-10-26
+Attending: Ian, James, Abid, Nathan, Leland
+* Project Part 3 complete (UML, design, etc.)
+* Whenever possible use a library
+* Ian checked that tests run
+* Non-trivial case: Character limitations
+* Ian: UML looks good for the most part
+* Ken using entitiy, boundary, control layer terminology. Same idea as MVC.
+* In the activities, no onCreate or standard methods (only things like button clicks)
+* EventMap handles clicks, scrolling, etc. on map
+* Loation helper does GPS handling
+* Discussion with Ken: With the way with Firebase made, must be tightly coupled with object models
+  * TODO: Include as a note
+* Only refer to feedback made before the deadline
+* Most important things are 
+* Offline functionality not in use cases because they are not customer-facing
+  * Decision: Offline/online behaviour is not a use case but a requirement.
+  * James: We will add in some use case for offline behaviour
+* Skeletal code for code is complete
+* Two more meetings with Ian before Part 4 due date, possibly one more meeting with another TA
+  * Ian away November 3 to 15
+* Ian: Will try to finish Assignment 1 UML by next week
+
 ## 2017-10-19
 Attending: Ian, James, Nathan, Leland
 * Marks before the weekend
