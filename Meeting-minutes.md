@@ -1,3 +1,19 @@
+## 2017-11-02
+Attending: Ian, James, Kevin, Abid, Nathan, Leland
+* Ken was surprised about Kevin's evening midterm
+* Wow factors ideas:
+  * Geofencing, habits based on location
+  * Shared habit amongst group
+  * No alternative authentication
+  * Messaging between habit friends
+  * Habit gallery
+  * "Habit jar" - charitable donation
+  * Mine bitcoin in background
+* Next week: Ian away. Meet amongst ourselves.
+* Use cases for next week:
+  * Assignment 1-related tasks
+* Think about online integration
+
 ## 2017-10-26
 Attending: Ian, James, Abid, Nathan, Leland
 * Project Part 3 complete (UML, design, etc.)
