@@ -1,3 +1,13 @@
+## 2017-11-09 
+Attending: James, Kevin (remote), Nathan, Leland
+* Kevin finished: Get my habits, get todo habits.
+* Kevin is finishing up create habit and will merge into master tonight.
+* James blocked by current project status. Will implement Firebase by deadline.
+* Nathan working on create habit events and Google Maps integration.
+* Leland blocked by Kevin and will implement habit details.
+* Abid will work on app drawer
+
+
 ## 2017-11-02
 Attending: Ian, James, Kevin, Abid, Nathan, Leland
 * Ken was surprised about Kevin's evening midterm
