@@ -1,12 +1,12 @@
 # Part 4
-- [x] UC 01.01 (CreateHabit) - @Megasonic988  
-- [x] UC 01.02 (ViewHabit) - @lelandjansen
-- [x] UC 01.03 (EditHabit) - @lelandjansen @jhryniw 
-- [x] UC 01.04 (DeleteHabit) - @lelandjansen @jhryniw 
-- [x] UC 01.05 (GetMyHabits) - @Megasonic988 @jhryniw 
-- [x] UC 01.06 (GetTodoHabits) - @Megasonic988 @jhryniw 
-- [x] Navigation drawer - @abidrahman 
-- [x] UC 02.01 (AddHabitEvent) - @nwlieb 
+- [x] UC 01.01 (CreateHabit)  
+- [x] UC 01.02 (ViewHabit)
+- [x] UC 01.03 (EditHabit) 
+- [x] UC 01.04 (DeleteHabit) 
+- [x] UC 01.05 (GetMyHabits) 
+- [x] UC 01.06 (GetTodoHabits) 
+- [x] Navigation drawer 
+- [x] UC 02.01 (AddHabitEvent) 
 
 # Part 5
 * UC 03.01 (ViewHabitHistory)
