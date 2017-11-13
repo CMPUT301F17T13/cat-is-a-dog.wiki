@@ -7,6 +7,7 @@
 - [x] UC 01.06 (GetTodoHabits) 
 - [x] Navigation drawer 
 - [x] UC 02.01 (AddHabitEvent) 
+- [x] Firebase integration for habits
 
 # Part 5
 * UC 03.01 (ViewHabitHistory)
