@@ -5,11 +5,11 @@
 * UC 01.04 (DeleteHabit)
 * UC 01.05 (GetMyHabits)
 * UC 01.06 (GetTodoHabits)
-* UC 01.07 (GetFollowingHabits)
 * UC 02.01 (AddHabitEvent)
 * UC 02.02 (ViewHabitEvent)
 * UC 02.03 (EditHabitEvent)
 * UC 02.04 (DeleteHabitEvent)
+* Navigation Drawer
 
 # Part 5
 * UC 03.01 (ViewHabitHistory)
@@ -20,4 +20,5 @@
 * UC 04.01 (ViewUsersList)
 * UC 04.02 (RequestFollow)
 * UC 04.04 (AcceptFollow)
+* UC 01.07 (GetFollowingHabits)
 
