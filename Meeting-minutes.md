@@ -1,4 +1,11 @@
 ## 2017-11-09 
+Attending: James, Kevin, Nathan, Leland, Abid
+* Demo
+* Discussion about Firebase database abstraction
+* Discussion about test mocking for Firebase
+  * Ian suggests looking into super mock
+
+## 2017-11-09 
 Attending: James, Kevin (remote), Nathan, Leland, Abid (remote)
 * Kevin finished: Get my habits, get todo habits.
 * Kevin is finishing up create habit and will merge into master tonight.
