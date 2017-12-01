@@ -1,6 +1,5 @@
 Prerequisites:
-* node v8.0.0
-* 
+* node v6.0.0 or higher
 
 run the emulator
 run `adb pull /system/etc/hosts C:/Users/<username>/Desktop/hosts`
