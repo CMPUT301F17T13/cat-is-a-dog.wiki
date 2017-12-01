@@ -3,14 +3,26 @@ Prerequisites:
 * 
 
 run the emulator
-run `adb pull /system/etc/hosts C:\Users\<username>\Desktop
+run `adb pull /system/etc/hosts C:/Users/<username>/Desktop/hosts`
 
 Append to the hosts file:
 `10.0.2.2 test.firebaseio.com`
 
 ```
-# Use emulator -list-avds to get the emulator 
-emulator -writable-system -netdelay none -netspeed full -avd <emulator-name>
+# Use emulator -list-avds to get the emulator and fill <emulator-name>
+# Shutdown the emulator and run the next two commands in 2 terminals in quick succession (within 2 seconds)
 
-./adb root && ./adb -s emulator-5554 remount && ./adb -s emulator-5554 push ~/Desktop/hosts /system/etc/hosts
+emulator -writable-system -netdelay none -netspeed full -avd <emulator-name>
+adb root && adb -s emulator-5554 remount && adb -s emulator-5554 push C:/Users/<username>/Desktop/hosts /system/etc/hosts
+```
+
+Open Android Studio
+Select Build -> Select Build Variant
+Change the build variant to mock
+
+
+In mock-firebase-server directory run:
+```
+npm install
+npm start
 ```
