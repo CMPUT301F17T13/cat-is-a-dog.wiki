@@ -2,9 +2,9 @@
 * node v6.0.0 or higher
 
 ### Installation Instructions
-First add the following line to your hosts file.
-`127.0.0.1 test.firebaseio.com`
-On Windows Machines this file is found at `C:/Windows/System32/drivers/etc/hosts` or `/etc/hosts` on Linux.
+First add the following line to your hosts file. 
+`127.0.0.1 test.firebaseio.com` 
+On Windows machines this file is found at `C:/Windows/System32/drivers/etc/hosts` or `/etc/hosts` on Linux.
 
 Next pull the existing hosts file off a running emulator
 * run the emulator
