@@ -20,8 +20,17 @@ Open Android Studio
 Select Build -> Select Build Variant
 Change the build variant to mock
 
+Now to fix black screen in the emulator, start the emulator then run:
+```
+$ adb root
+$ adb shell
+$ su
+# mount -o rw,remount /system
+```
+Now restart the emulator
 
-In mock-firebase-server directory run:
+
+To start the mock server go to the mock-firebase-server directory and run:
 ```
 npm install
 npm start
