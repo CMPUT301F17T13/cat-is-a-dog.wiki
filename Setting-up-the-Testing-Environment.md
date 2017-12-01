@@ -20,12 +20,13 @@ Open Android Studio
 Select Build -> Select Build Variant
 Change the build variant to mock
 
-Now to fix black screen in the emulator, start the emulator then run:
+Now to fix black screen in the emulator, close the emulator then run:
 ```
+$ emulator -writable-system -netdelay none -netspeed full -avd <emulator-name>
 $ adb root
 $ adb shell
-$ su
-# mount -o rw,remount /system
+# su
+# mount -o ro,remount /system
 ```
 Now restart the emulator
 
