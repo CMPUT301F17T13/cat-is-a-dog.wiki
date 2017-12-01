@@ -1,9 +1,11 @@
 ### Prerequisites:
 * node v6.0.0 or higher
+* Android Studio
+* an android emulator, min API 19 with google apis installed
+* the repository clone on your local computer
 
 ### Installation Instructions
-First add the following line to your hosts file. 
-`127.0.0.1 test.firebaseio.com` 
+First add the following line to your hosts file: `127.0.0.1 test.firebaseio.com`<br> 
 On Windows machines this file is found at `C:/Windows/System32/drivers/etc/hosts` or `/etc/hosts` on Linux.
 
 Next pull the existing hosts file off a running emulator
