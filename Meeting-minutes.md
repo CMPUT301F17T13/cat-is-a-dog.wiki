@@ -1,4 +1,10 @@
-## 2017-11-09 
+## 2017-11-30 
+Attending: James, Nathan, Leland, Abid
+* Got testing working (see wiki page)
+* No feedback or things to change for Part 4
+* Work on finishing Part 5
+
+## 2017-11-24
 Attending: James, Kevin, Nathan, Leland, Abid
 * Demo
 * Discussion about Firebase database abstraction
