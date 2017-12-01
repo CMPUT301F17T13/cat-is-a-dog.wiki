@@ -1,10 +1,16 @@
-Prerequisites:
+### Prerequisites:
 * node v6.0.0 or higher
 
-run the emulator
-run `adb pull /system/etc/hosts C:/Users/<username>/Desktop/hosts`
+### Installation Instructions
+First add the following line to your hosts file.
+`127.0.0.1 test.firebaseio.com`
+On Windows Machines this file is found at `C:/Windows/System32/drivers/etc/hosts` or `/etc/hosts` on Linux.
 
-Append to the hosts file:
+Next pull the existing hosts file off a running emulator
+* run the emulator
+* run `adb pull /system/etc/hosts C:/Users/<username>/Desktop/hosts`
+
+Append the following line to the hosts file:
 `10.0.2.2 test.firebaseio.com`
 
 ```
@@ -30,7 +36,7 @@ $ adb shell
 Now restart the emulator
 
 
-To start the mock server go to the mock-firebase-server directory and run:
+To start the mock server go to the mock-firebase-server directory in our respository and run:
 ```
 npm install
 npm start
