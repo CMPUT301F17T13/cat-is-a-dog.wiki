@@ -5,7 +5,7 @@
 * the repository clone on your local computer
 
 
-Start the mock server go to the mock-firebase-server directory in our respository and run:
+To start the mock server go to the mock-firebase-server directory in our respository and run:
 ```
 npm install
 npm start
