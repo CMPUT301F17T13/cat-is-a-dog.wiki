@@ -3,8 +3,6 @@
 * Android Studio
 * an android emulator, min API 19 with google apis installed
 * the repository clone on your local computer
-```
-***
 
 
 Start the mock server go to the mock-firebase-server directory in our respository and run:
