@@ -11,4 +11,4 @@ npm install
 npm start
 ```
 
-Now restart the emulator and run the tests. Note, the tests will only work on the emulator.
+Now start the emulator and run the tests. Note, the tests will only work on the emulator.
